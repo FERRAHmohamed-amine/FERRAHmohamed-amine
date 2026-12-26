@@ -16,7 +16,7 @@
   <table border="0">
     <tr>
       <td align="center" valign="middle">
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=FERRAHmohamed-amine&theme=radical" alt="Most Used Languages by repository" />
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=FERRAHmohamed-amine&theme=radical" alt="Top Languages by Commit" />
       </td>
       <td align="center" valign="middle">
         <img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" width="270" alt="Coding" />
