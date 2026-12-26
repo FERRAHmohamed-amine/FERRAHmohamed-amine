@@ -58,7 +58,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=FERRAHmohamed-amine&theme=radical&show_icons=true&locale=en" alt="Mohamed Amine Ferrah's GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=FERRAHmohamed-amine&theme=radical" alt="Mohamed Amine Ferrah's GitHub Stats" />
 </div>
 
 ---
