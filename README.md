@@ -16,7 +16,7 @@
   <table border="0">
     <tr>
       <td align="center" valign="middle">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FERRAHmohamed-amine&theme=radical&langs_count=6&hide_border=false" alt="Most Used Languages" />
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=FERRAHmohamed-amine&theme=radical" alt="Most Used Languages by repository" />
       </td>
       <td align="center" valign="middle">
         <img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" width="270" alt="Coding" />
@@ -69,7 +69,7 @@
 - 🔐 Passionate about cybersecurity, networking, offensive security, and software development.
 - 🔍 Interested in **Offensive Security**, **Web Security**, and **Network Security**.
 - 🧪 Exploring **Web Exploitation** and **Binary Exploitation (pwn)**.
-- 💻 Learning and developing with **C, Python, and JavaScript**.
+- 💻 Building primarily in **C**, with **Python, JavaScript, HTML/CSS, and SQL**.
 - 🛠️ Practicing through personal projects, CTFs, and cybersecurity labs.
 - 🚀 Interested in cybersecurity research, innovation, and entrepreneurship.
 - 🤝 Member of **Cyber Innovators Club**.
@@ -80,7 +80,7 @@
 
 | Domain | Skills & Tools |
 |---|---|
-| **Programming** | C, Python, JavaScript, SQL |
+| **Programming** | C (primary), Python, JavaScript, HTML/CSS, SQL, Jupyter Notebook |
 | **Cybersecurity** | Web Security, Network Security, Penetration Testing, Web Exploitation, Binary Exploitation (pwn) |
 | **Networking** | TCP/IP, VLANs, ACLs, VPNs, Wireshark |
 | **Tools** | Kali Linux, Burp Suite, Nmap, Wireshark, Git |
@@ -90,22 +90,21 @@
 
 ## 🚀 Featured Project
 
-### [Web Mini CTF](https://github.com/FERRAHmohamed-amine/web-mini-ctf)
+### [Security Utility Library Suite (ALSDS)](https://github.com/FERRAHmohamed-amine/ALSDS-project-S1-2025-2026)
 
-A browser-based mini CTF that teaches classic web security through six safe, simulated challenges: view-source disclosure, layered encoding, client-side authentication bypass, cookie tampering, SQL injection, and JWT `alg: none`.
+A modular **C** security toolkit built from scratch, exploring core cybersecurity and algorithmic concepts: encryption techniques, mathematical utilities, user authentication, security auditing, and log monitoring.
 
 <p>
-  <img src="https://img.shields.io/badge/HTML-CSS-JavaScript-3fb950?style=flat-square" alt="Vanilla HTML, CSS and JavaScript" />
-  <img src="https://img.shields.io/badge/backend-none-58a6ff?style=flat-square" alt="No backend" />
-  <img src="https://img.shields.io/badge/challenges-6-3fb950?style=flat-square" alt="6 challenges" />
-  <a href="https://github.com/FERRAHmohamed-amine/web-mini-ctf">
-    <img src="https://img.shields.io/badge/source-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Web Mini CTF source on GitHub" />
+  <img src="https://img.shields.io/badge/language-C-00599C?style=flat-square&logo=c&logoColor=white" alt="Written in C" />
+  <img src="https://img.shields.io/github/stars/FERRAHmohamed-amine/ALSDS-project-S1-2025-2026?style=flat-square&color=3fb950" alt="GitHub stars" />
+  <a href="https://github.com/FERRAHmohamed-amine/ALSDS-project-S1-2025-2026">
+    <img src="https://img.shields.io/badge/source-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Security Utility Library Suite source on GitHub" />
   </a>
 </p>
 
-- 🎯 Six interactive challenges with a live scoreboard, progress saving, and complete writeups.
-- 💻 Vanilla HTML, CSS, and JavaScript — no backend, no frameworks, and no build step.
-- 🛡️ Every vulnerability is safely simulated in the browser; nothing is executed or sent anywhere.
+- 🔐 Modular C libraries for encryption, user authentication, security auditing, and log monitoring.
+- 🧮 Practical implementations of foundational security and algorithmic concepts from scratch.
+- 🥇 Written in **C**, my most-used language on GitHub.
 
 ---
 
