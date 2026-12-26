@@ -88,6 +88,27 @@
 
 ---
 
+## 🚀 Featured Project
+
+### [Web Mini CTF](https://github.com/FERRAHmohamed-amine/web-mini-ctf)
+
+A browser-based mini CTF that teaches classic web security through six safe, simulated challenges: view-source disclosure, layered encoding, client-side authentication bypass, cookie tampering, SQL injection, and JWT `alg: none`.
+
+<p>
+  <img src="https://img.shields.io/badge/HTML-CSS-JavaScript-3fb950?style=flat-square" alt="Vanilla HTML, CSS and JavaScript" />
+  <img src="https://img.shields.io/badge/backend-none-58a6ff?style=flat-square" alt="No backend" />
+  <img src="https://img.shields.io/badge/challenges-6-3fb950?style=flat-square" alt="6 challenges" />
+  <a href="https://github.com/FERRAHmohamed-amine/web-mini-ctf">
+    <img src="https://img.shields.io/badge/source-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Web Mini CTF source on GitHub" />
+  </a>
+</p>
+
+- 🎯 Six interactive challenges with a live scoreboard, progress saving, and complete writeups.
+- 💻 Vanilla HTML, CSS, and JavaScript — no backend, no frameworks, and no build step.
+- 🛡️ Every vulnerability is safely simulated in the browser; nothing is executed or sent anywhere.
+
+---
+
 ## 🔭 Currently Exploring
 
 ```text
@@ -97,3 +118,4 @@
 [+] Web Application & API Security
 [+] Python for Cybersecurity Automation
 [+] Advanced Networking
+```
