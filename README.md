@@ -88,26 +88,6 @@
 
 ---
 
-## 🚀 Featured Project
-
-### [Security Utility Library Suite (ALSDS)](https://github.com/FERRAHmohamed-amine/ALSDS-project-S1-2025-2026)
-
-A modular **C** security toolkit built from scratch, exploring core cybersecurity and algorithmic concepts: encryption techniques, mathematical utilities, user authentication, security auditing, and log monitoring.
-
-<p>
-  <img src="https://img.shields.io/badge/language-C-00599C?style=flat-square&logo=c&logoColor=white" alt="Written in C" />
-  <img src="https://img.shields.io/github/stars/FERRAHmohamed-amine/ALSDS-project-S1-2025-2026?style=flat-square&color=3fb950" alt="GitHub stars" />
-  <a href="https://github.com/FERRAHmohamed-amine/ALSDS-project-S1-2025-2026">
-    <img src="https://img.shields.io/badge/source-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Security Utility Library Suite source on GitHub" />
-  </a>
-</p>
-
-- 🔐 Modular C libraries for encryption, user authentication, security auditing, and log monitoring.
-- 🧮 Practical implementations of foundational security and algorithmic concepts from scratch.
-- 🥇 Written in **C**, my most-used language on GitHub.
-
----
-
 ## 🔭 Currently Exploring
 
 ```text
